@@ -20,7 +20,9 @@
 //      model for everything, so nothing was wasted on the cheap one." — 22
 //      words, over the cap; the expensive-model logic is good but needs
 //      trimming it cannot afford.
-// Running the program prints that one message, and nothing else.
+// Running the program prints that one message, and nothing else. (Revised
+// twice: first held in a list, then returned to this direct form — the
+// printed message never changed.)
 
 const line =
   "I burned the month's API budget overnight. The good news: I did it very efficiently, with excellent prompt hygiene.";
